@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayandip Sana | Frontend and backend portfolio</title>
+<meta name="claude:search" content="Portfolio of Ayandip Sana, a third-year BTech student. It shows a draggable 3D stack of frontend and backend skills, a driver drowsiness detection project and education.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro"><h2>Ayandip Sana’s portfolio</h2><canvas id="warp" aria-hidden="true"></canvas><button id="enter" type="button">Enter my website</button></div>
+<nav aria-label="Sections"><strong>MyPortfolio</strong><a href="#about">Profile</a><a href="#skills">Skills</a><a href="#project">Project</a><a href="#education">Education</a><a href="#documents">Documents</a><a href="#details">Contact details</a><a href="#contact">Message me</a></nav>
+<main>
+<div class="hero">
+  <div>
+    <div class="orbit"><img class="photo" id="me" alt="Ayandip Sana" width="220" height="220" src="images/photo.jpg"></div>
+    <h1 class="type" aria-label="Ayandip Sana"><span aria-hidden="true">Ayandip Sana</span><b id="typed" aria-hidden="true">Ayandip Sana</b></h1>
+    <p>Third-year BTech Information Technology student at MCKV Institute of Engineering, building skills in frontend and backend development. From Tarakeswar, Hooghly.</p>
+    <p><a class="cta" href="#project">View my project</a><a class="cta alt" href="#contact">Contact me</a><button type="button" class="doc" data-doc="cv">View my CV</button></p>
+  </div>
+  <div id="scene" tabindex="0" role="img" aria-label="3D skill stack: frontend with HTML and CSS, backend with C, C++ and Java. Drag or use arrow keys to rotate.">
+    <div id="stack">
+      <div class="layer base"><b>Foundation</b><span>BTech, 3rd year</span></div>
+      <div class="layer back"><b>Backend</b><span>C, C++, Java</span></div>
+      <div class="layer front"><b>Frontend</b><span>HTML, CSS</span></div>
+    </div>
+  </div>
+</div>
+<div class="facts"><p><b>3rd year</b>BTech IT student</p><p><b>5</b>Languages: C, C++, Java, HTML, CSS</p><p><b>AI safety</b>Team project in development</p></div>
+<section id="about">
+  <h2>Profile</h2>
+  <p>I’m Ayandip Sana, currently in the third year of my BTech degree in Information Technology. I’m interested in both sides of software: the pages people see and the logic that runs behind them. I’m currently working with my teammates on an AI-based safety project.</p>
+</section>
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="cubebox" aria-hidden="true"><div class="cube"><span style="--r:0deg">C</span><span style="--r:90deg">C++</span><span style="--r:180deg">Java</span><span style="--r:270deg">HTML</span><span>CSS</span><span>&lt;/&gt;</span></div></div>
+  <div class="cols">
+    <div class="tilt"><h3>Frontend</h3><p>HTML for page structure and CSS for layout, styling and responsive design.</p></div>
+    <div class="tilt"><h3>Backend and programming</h3><p>C, C++, Java and Python. Database management with DBMS and SQL.</p></div>
+  </div>
+</section>
+<section id="project">
+  <h2>Project</h2>
+  <div class="tilt project"><h3>AI-based driver drowsiness detection system</h3><p>A team prototype that watches the driver’s eyes through a webcam. It calculates the Eye Aspect Ratio, and when the eyes stay closed for 20 frames in a row it shows a warning and sounds an alarm.</p><p>Built with Python, OpenCV, MediaPipe and NumPy.</p><p><button type="button" class="doc" data-doc="report">View report</button> <button type="button" class="doc" data-doc="ppt">View presentation</button></p></div>
+</section>
+<section id="education">
+  <h2>Education</h2>
+  <ol>
+    <li><h3>BTech, MCKV Institute of Engineering</h3><p>Information Technology, currently in 3rd year</p></li>
+    <li><h3>Higher secondary</h3><p>Chiladangi Rabindra Vidiya Bithi, 62.62%</p></li>
+    <li><h3>Secondary</h3><p>Chiladangi Rabindra Vidiya Bithi, 74.24%</p></li>
+  </ol>
+  <h3>BTech semester results</h3>
+  <div class="sems">
+    <div class="tilt"><b>6.02</b>1st semester SGPA</div>
+    <div class="tilt"><b>6.84</b>2nd semester SGPA</div>
+    <div class="tilt"><b>8.07</b>3rd semester SGPA</div>
+    <div class="tilt"><b>8.44</b>4th semester SGPA</div>
+  </div>
+</section>
+<section id="documents">
+  <h2>Documents</h2>
+  <div class="cols">
+    <div class="tilt file"><img data-thumb="report" alt=""><h3>Project report</h3><p>Driver drowsiness detection, <span data-count="report"></span> pages</p><button type="button" class="doc" data-doc="report">Open report</button></div>
+    <div class="tilt file"><img data-thumb="ppt" alt=""><h3>Project PPT</h3><p>Project presentation, <span data-count="ppt"></span> slides</p><button type="button" class="doc" data-doc="ppt">Open PPT</button></div>
+    <div class="tilt file"><img data-thumb="cv" alt=""><h3>Curriculum vitae</h3><p>Education and skills, <span data-count="cv"></span> pages</p><button type="button" class="doc" data-doc="cv">Open CV</button></div>
+  </div>
+</section>
+<section id="details">
+  <h2>Contact details</h2>
+  <div class="cols">
+    <div class="tilt"><h3>Email</h3><p><a href="mailto:ayandipsana@gmail.com">ayandipsana@gmail.com</a></p></div>
+    <div class="tilt"><h3>Phone</h3><p><a href="tel:+919832132277">+91 98321 32277</a></p></div>
+  </div>
+</section>
+</main>
+<footer id="contact">
+  <h2>Send a message</h2>
+  <p id="links"></p>
+  <form id="form">
+    <label>Your name<input name="name" required maxlength="60"></label>
+    <label>Your email or phone<input name="reply" required maxlength="100"></label>
+    <label>Message<textarea name="text" rows="4" required maxlength="1000"></textarea></label>
+    <p>Ayandip will see what you send. Sending again replaces your earlier message.</p>
+    <button id="send" disabled>Send message</button>
+    <p id="status" role="status">Connecting…</p>
+  </form>
+  <small>© 2026 Ayandip Sana, Tarakeswar, Hooghly</small>
+  <div id="inbox" hidden><h2>Messages received</h2><div id="list"></div></div>
+</footer>
+<dialog id="viewer" aria-label="Project document"><form method="dialog"><strong id="doctitle"></strong><button class="doc">Close</button></form><div id="pages"></div></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
